@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>GitHub Radnom Repository</title>
+        <link rel="stylesheet" href="./styles/main.css" />
+    </head>
+    <body>
+        <div class="main">
+            <div class="finder">
+                <div class="finder-header">
+                    <div class="finder-header-avatar"></div>
+                    <h4 class="finder-header-title">GitHub Random Finder</h4>
+                </div>
+                <div class="finder-dropdown">
+                    <button
+                        id="finder-dropdown-button"
+                        type="button"
+                        class="finder-dropdown-button"
+                    >
+                        Select a Language
+                    </button>
+                    <ul class="finder-dropdown-list hidden">
+                        <li
+                            data-lang="javascript"
+                            class="finder-dropdown-list-item"
+                        >
+                            Javascript
+                        </li>
+                        <li
+                            data-lang="typescript"
+                            class="finder-dropdown-list-item"
+                        >
+                            Typescript
+                        </li>
+                        <li data-lang="C#" class="finder-dropdown-list-item">
+                            С#
+                        </li>
+                        <li data-lang="C++" class="finder-dropdown-list-item">
+                            C++
+                        </li>
+                        <li
+                            data-lang="Python"
+                            class="finder-dropdown-list-item"
+                        >
+                            Python
+                        </li>
+                        <li data-lang="Ruby" class="finder-dropdown-list-item">
+                            Ruby
+                        </li>
+                    </ul>
+                </div>
+                <div class="finder-result">
+                    <div class="finder-result-empty">
+                        <p class="finder-result-empty-text">
+                            Please select a language
+                        </p>
+                    </div>
+                </div>
+                <button class="finder-button"></button>
+            </div>
+        </div>
+
+        <script src="./js/index.js"></script>
+    </body>
+</html>

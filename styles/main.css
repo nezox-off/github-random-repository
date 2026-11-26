@@ -1,0 +1,133 @@
+:root {
+    --background: #1a1a1a;
+    --primary: #f0f0f0;
+    --text: #090909 --radius-sm: 0.125rem;
+    --radius-md: 0.25rem;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+}
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--background);
+    color: var(--primary);
+    font-family: "Arial", sans-serif;
+    font-size: 1.25em;
+}
+
+.hidden {
+    display: none;
+}
+
+.main {
+    height: 100dvh;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    width: 100%;
+}
+
+.finder {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    border: 1px solid color-mix(in oklab, var(--background) 90%, var(--primary));
+}
+
+.finder-header {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.finder-header-avatar {
+    width: 2rem;
+    height: 2rem;
+    border-radius: var(--radius-lg);
+    background: #000;
+    display: block;
+}
+
+.finder-dropdown {
+    position: relative;
+    .finder-dropdown-button {
+        padding: 8px 12px;
+        border: 1px solid
+            color-mix(in oklab, var(--background) 90%, var(--primary));
+        border-radius: var(--radius-lg);
+        cursor: pointer;
+        margin-bottom: 24px;
+        font-size: 16px;
+        text-align: left;
+        background: none;
+        width: 100%;
+        color: var(--primary);
+    }
+    .finder-dropdown-list {
+        position: absolute;
+        left: 0;
+        top: 48px;
+        list-style-type: none;
+        padding: 0;
+        margin: 0;
+        width: 100%;
+        background: var(--background);
+        border: 1px solid
+            color-mix(in oklab, var(--background) 90%, var(--primary));
+        border-radius: var(--radius-lg);
+        .finder-dropdown-list-item {
+            font-size: 14px;
+            cursor: pointer;
+            padding: 6px 12px;
+            &:hover {
+                background: color-mix(
+                    in oklab,
+                    var(--background) 90%,
+                    var(--primary)
+                );
+            }
+        }
+    }
+}
+.finder-result-card {
+    max-width: 250px;
+    margin-bottom: 16px;
+    .finder-result-card-details {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .finder-result-card-item {
+        font-size: 14px;
+    }
+    .finder-result-card-title {
+        margin-bottom: 4px;
+    }
+    .finder-result-card-desc {
+        font-size: 14px;
+        margin-bottom: 4px;
+    }
+    .finder-result-empty-text {
+        text-align: center;
+        font-size: 14px;
+        color: var(--text);
+    }
+}
+
+.finder-button {
+    background: var(--primary);
+    color: var(--background);
+    width: 100%;
+    padding: 4px 0;
+    outline: 0;
+    border: none;
+    cursor: pointer;
+}
